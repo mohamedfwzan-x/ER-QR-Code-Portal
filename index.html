@@ -411,7 +411,7 @@ td.num,th.num{font-variant-numeric:tabular-nums}
 
 
   /* ---------- activity log + admin ---------- */
-  var ADMIN_PW='\u0000disabled-in-live-mode'; // preview mode only. With Supabase connected the password is checked on the server (see schema.sql) and this value is never used
+  var ADMIN_PW='ER1979x'; // used in preview mode only. With Supabase connected the password is checked on the server (see schema.sql)
   var LOG_KEY='er_qr_log', mem=[];
   function loadLog(){ try{ return JSON.parse(localStorage.getItem(LOG_KEY)||'[]') }catch(e){ return mem } }
   function saveLog(a){ mem=a; try{ localStorage.setItem(LOG_KEY,JSON.stringify(a)) }catch(e){} }
